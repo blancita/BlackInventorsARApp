@@ -1,0 +1,17 @@
+[
+{
+    "id": "traffic-signal",
+    "name": "Traffic Signal",
+    "year": "1923",
+    "inventor_ids": ["garrett-morgan"]
+},
+
+{
+    "id": "mathematical-modeling-of-the-earth",
+    "name": "Foundation for modern day GPS",
+    "year": "1980",
+    "inventor_ids": ["gladys-west"]
+}
+
+
+]

@@ -1,0 +1,19 @@
+[
+{
+    "id": "garrett-morgan",
+    "name": "Garrett Morgan",
+    "born": "1877",
+    "death": "1963",
+    "country": "United States",
+    "invention": "Traffic Signal"
+},
+
+{
+    "id": "gladys-west",
+    "name": "Dr. Gladys West",
+    "born": "1930",
+    "death": "2026",
+    "country": "United States",
+    "invention": "Mathematical Modeling of the Earth"
+}
+]
