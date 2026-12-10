@@ -5,7 +5,8 @@
     "born": "1877",
     "death": "1963",
     "country": "United States",
-    "invention": "Traffic Signal"
+    "invention": "Traffic Signal",
+    "description": "Garrett Morgan invented the traffic signal, which helped regulate traffic and improve road safety."
 },
 
 {
@@ -14,6 +15,48 @@
     "born": "1930",
     "death": "2026",
     "country": "United States",
-    "invention": "Mathematical Modeling of the Earth"
+    "invention": "Mathematical Modeling of the Earth",
+    "description": "Dr. Gladys West developed mathematical models of the Earth that contributed to the creation of GPS technology."
+},
+
+{
+    "id": "mary-kenner",
+    "name": "Mary Beatrice Davidson Kenner",
+    "born": "1912",
+    "death": "2006",
+    "country": "United States",
+    "invention": "Sanitary Belt",
+    "description": "Mary Kenner invented the sanitary belt, an early version of the modern sanitary pad."
+},
+
+{
+    "id": "sarah-boone",
+    "name": "Sarah Boone",
+    "born": "1832",
+    "death": "1904",
+    "country": "United States",
+    "invention": "Ironing Board",
+    "description": "Sarah Boone improved the ironing board, making it more effective for pressing clothes."
+},
+
+{
+    "id": "alice-parker",
+    "name": "Alice H. Parker",
+    "born": "1895",
+    "death": "1920",
+    "country": "United States",
+    "invention": "Central Heating Furnace",
+    "description": "Alice H. Parker invented the central heating furnace, which improved home heating systems."
+},
+
+{
+    "id":"valerie-thomas",
+    "name": "Valerie Thomas",
+    "born": "1943",
+    "death": "",
+    "country": "United States",
+    "invention": "Illusion Transmitter",
+    "description": "Valerie Thomas invented the illusion transmitter, a device that creates optical illusions and has applications in 3D imaging."
 }
+
 ]

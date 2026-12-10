@@ -11,7 +11,34 @@
     "name": "Foundation for modern day GPS",
     "year": "1980",
     "inventor_ids": ["gladys-west"]
-}
+},
 
+{
+    "id": "sanitary-belt",
+    "name": "Sanitary Belt",
+    "year": "1950",
+    "inventor_ids": ["mary-kenner"]
+},
+
+{
+    "id": "ironing-board",
+    "name": "Ironing Board",
+    "year": "1892",
+    "inventor_ids": ["sarah-boone"]
+},
+
+{
+    "id": "central-heating-furnace",
+    "name": "Central Heating Furnace",
+    "year": "1920",
+    "inventor_ids": ["alice-parker"]
+},
+
+{
+    "id": "illusion-transmitter",
+    "name": "Illusion Transmitter",
+    "year": "1980",
+    "inventor_ids": ["valerie-thomas"]
+}
 
 ]
