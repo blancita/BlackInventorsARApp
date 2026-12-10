@@ -113,6 +113,20 @@
     "born":"1838",
     "death":"1918",
     "country":"United States"
+},
+{
+    "id":"thomas-martin",
+    "name":"Thomas J. Martin",
+    "born":"1842",
+    "death":"1872",
+    "country":"United States"
+},
+{
+    "id":"thomas-carrington",
+    "name":"Thomas Carrington",
+    "born": "1842",
+    "death": "1918",
+    "country": "United States"
 }
 
 ]

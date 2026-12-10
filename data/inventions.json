@@ -121,6 +121,25 @@
     "year": "1887",
     "inventor_ids": ["alexander-miles"],
     "description": "Patent for automatic opening and closing of elevator doors"
+},
+{
+    "id":"fire-extinguisher",
+    "name": "Fire Extinguisher",
+    "year": "1872",
+    "inventor_ids": ["thomas-martin"]
+},
+{
+    "id":"stethoscope",
+    "name": "Stethoscope",
+    "year": "1882",
+    "inventor_ids": ["thomas-carrington"]
+},
+{
+    "id":"improved-kitchen-range",
+    "name": "Improved Kitchen Range",
+    "year": "1890",
+    "inventor_ids": ["thomas-martin"],
+    "description":"Allowed for heat to be selectively applied to top or bottom ovens"
 }
 
 ]
