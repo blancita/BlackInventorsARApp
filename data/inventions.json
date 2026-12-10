@@ -140,6 +140,48 @@
     "year": "1890",
     "inventor_ids": ["thomas-martin"],
     "description":"Allowed for heat to be selectively applied to top or bottom ovens"
+},
+{
+    "id":"improved-stove",
+    "name": "Improved Stove",
+    "year": "1895",
+    "inventor_ids": ["thomas-martin"],
+    "description": "Enhanced stove design for better heat distribution"
+},
+{
+    "id":"electric-lamp",
+    "name": "Electric Lamp",
+    "year": "1881",
+    "inventor_ids": ["lewis-latimer"],
+    "description": "Improved carbon filament for electric lamps"
+},
+{
+    "id":"light-bulb",
+    "name": "Light Bulb",
+    "year": "1881",
+    "inventor_ids": ["lewis-latimer"],
+    "description": "Improved carbon filament for electric lamps"
+},
+{
+    "id":"safety-circuit",
+    "name": "Safety Circuit",
+    "year": "1884",
+    "inventor_ids": ["granville-woods"],
+    "description": "Patent for an improved safety circuit for electrical systems"
+},
+{
+    "id":"steam-boiler-furnace",
+    "name": "Steam Boiler Furnace",
+    "year": "1884",
+    "inventor_ids": ["granville-woods"],
+    "description": "Patent for an improved steam boiler furnace"
+},
+{
+    "id":"telegraphony",
+    "name": "Telegraphony",
+    "year": "1885",
+    "inventor_ids": ["granville-woods"],
+    "description": "Patent for a device combining telegraph and telephone functions"
 }
 
 ]

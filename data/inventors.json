@@ -127,6 +127,20 @@
     "born": "1842",
     "death": "1918",
     "country": "United States"
+},
+{
+    "id":"lewis-latimer",
+    "name": "Lewis Latimer",
+    "born": "1848",
+    "death": "1928",
+    "country": "United States"
+},
+{
+    "id":"granville-woods",
+    "name": "Granville T. Woods",
+    "born": "1856",
+    "death": "1910",
+    "country": "United States"
 }
 
 ]
