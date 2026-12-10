@@ -39,6 +39,80 @@
     "name": "Illusion Transmitter",
     "year": "1980",
     "inventor_ids": ["valerie-thomas"]
+},
+{
+    "id": "telecommunications-research",
+    "name": "Telecommunications Research",
+    "year": "1970",
+    "inventor_ids": ["shirley-jackson"]
+},
+
+{
+    "id": "fiber-optic-cables",
+    "name": "Fiber Optic Cables",
+    "year": "1970",
+    "inventor_ids": ["shirley-jackson"]
+},
+
+{
+    "id": "touch-tone-telephone",
+    "name": "Touch-Tone Telephone",
+    "year": "1970",
+    "inventor_ids": ["shirley-jackson"]
+},
+{
+    "id": "super-soaker",
+    "name": "Super Soaker",
+    "year": "1989",
+    "inventor_ids": ["lonnie-johnson"]
+},
+{
+    "id": "water-gun",
+    "name": "Water Gun",
+    "year": "1989",
+    "inventor_ids": ["lonnie-johnson"]
+},
+{
+   "id": "peanut-based-products",
+   "name": "Peanut-based Products",
+   "year": "1920",
+   "inventor_ids": ["george-washington-carver"]
+},
+{
+    "id": "laserphaco-probe",
+    "name": "Laserphaco Probe",
+    "year": "1986",
+    "inventor_ids": ["patricia-bath"]
+},
+{
+    "id": "airplane-propeller",
+    "name": "Airplane Propeller",
+    "year": "1940",
+    "inventor_ids": ["james-adams"]
+},
+{
+    "id": "fireplace-damper",
+    "name": "Fireplace Damper",
+    "year": "1950",
+    "inventor_ids": ["virgie-ammons"]
+},
+{
+    "id":"murphy-bed",
+    "name": "Murphy Bed",
+    "year": "1911",
+    "inventor_ids": ["leonard-bailey"]
+},
+{
+    "id":"stamping-machine",
+    "name": "Stamping Machine",
+    "year": "1879",
+    "inventor_ids": ["leonard-bailey"]
+},
+{
+    "id":"biscuit-cutter",
+    "name": "Biscuit Cutter",
+    "year": "1875",
+    "inventor_ids": ["alexander-ashbourne"]
 }
 
 ]

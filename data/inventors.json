@@ -4,9 +4,7 @@
     "name": "Garrett Morgan",
     "born": "1877",
     "death": "1963",
-    "country": "United States",
-    "invention": "Traffic Signal",
-    "description": "Garrett Morgan invented the traffic signal, which helped regulate traffic and improve road safety."
+    "country": "United States"
 },
 
 {
@@ -14,9 +12,7 @@
     "name": "Dr. Gladys West",
     "born": "1930",
     "death": "2026",
-    "country": "United States",
-    "invention": "Mathematical Modeling of the Earth",
-    "description": "Dr. Gladys West developed mathematical models of the Earth that contributed to the creation of GPS technology."
+    "country": "United States"
 },
 
 {
@@ -24,9 +20,7 @@
     "name": "Mary Beatrice Davidson Kenner",
     "born": "1912",
     "death": "2006",
-    "country": "United States",
-    "invention": "Sanitary Belt",
-    "description": "Mary Kenner invented the sanitary belt, an early version of the modern sanitary pad."
+    "country": "United States"
 },
 
 {
@@ -34,9 +28,7 @@
     "name": "Sarah Boone",
     "born": "1832",
     "death": "1904",
-    "country": "United States",
-    "invention": "Ironing Board",
-    "description": "Sarah Boone improved the ironing board, making it more effective for pressing clothes."
+    "country": "United States"
 },
 
 {
@@ -44,9 +36,7 @@
     "name": "Alice H. Parker",
     "born": "1895",
     "death": "1920",
-    "country": "United States",
-    "invention": "Central Heating Furnace",
-    "description": "Alice H. Parker invented the central heating furnace, which improved home heating systems."
+    "country": "United States"
 },
 
 {
@@ -54,9 +44,68 @@
     "name": "Valerie Thomas",
     "born": "1943",
     "death": "",
-    "country": "United States",
-    "invention": "Illusion Transmitter",
-    "description": "Valerie Thomas invented the illusion transmitter, a device that creates optical illusions and has applications in 3D imaging."
+    "country": "United States"
+},
+
+{
+    "id": "shirley-jackson",
+    "name": "Shirley Ann Jackson",
+    "born": "1946",
+    "death": "",
+    "country": "United States"
+},
+{
+    "id": "lonnie-johnson",
+    "name": "Lonnie Johnson",
+    "born": "1949",
+    "death": "",
+    "country": "United States"
+},
+{
+    "id": "george-washington-carver",
+    "name": "George Washington Carver",
+    "born": "1864",
+    "death": "1943",
+    "country": "United States"
+    
+},
+{
+    "id":"patricia-bath",
+    "name": "Patricia Bath",
+    "born": "1942",
+    "death": "2019",
+    "country": "United States"
+
+},
+{
+    "id":"james-adams",
+    "name": "James Adams",
+    "born": "1920",
+    "death": "",
+    "country": "United States"
+
+},
+{
+    "id":"virgie-ammons",
+    "name": "Virgie Ammons",
+    "born": "1908",
+    "death": "2000",
+    "country": "United States"
+
+},
+{
+    "id": "leonard-bailey",
+    "name": "Leonard Bailey",
+    "born":"1825",
+    "death":"1918",
+    "country":"United States"
+},
+{
+    "id":"alexander-ashbourne",
+    "name": "Alexander P. Ashbourne",
+    "born":"1820",
+    "death":"1915",
+    "country":"United States"
 }
 
 ]
