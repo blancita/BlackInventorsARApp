@@ -106,6 +106,13 @@
     "born":"1820",
     "death":"1915",
     "country":"United States"
+},
+{
+    "id":"alexander-miles",
+    "name": "Alexander Miles",
+    "born":"1838",
+    "death":"1918",
+    "country":"United States"
 }
 
 ]

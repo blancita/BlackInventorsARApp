@@ -112,7 +112,15 @@
     "id":"biscuit-cutter",
     "name": "Biscuit Cutter",
     "year": "1875",
-    "inventor_ids": ["alexander-ashbourne"]
+    "inventor_ids": ["alexander-ashbourne"],
+    "description": "Patent for cutting biscuits"
+},
+{
+    "id":"elevator-improvement",
+    "name": "Elevator Improvement",
+    "year": "1887",
+    "inventor_ids": ["alexander-miles"],
+    "description": "Patent for automatic opening and closing of elevator doors"
 }
 
 ]
